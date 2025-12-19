@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+numpy
+PyPDF2
+beautifulsoup4
+openai
+python-dotenv
